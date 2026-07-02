@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Delbee Flowers — Цэцгийн дэлгүүр | Шинэхэн баглаа, бэлэг</title>
+  <meta name="description" content="Delbee Flowers — Төрсөн өдөр, хурим, хайртай хүндээ зориулсан шинэхэн цэцгийн баглаа. Улаанбаатар хотод 6 салбартай цэцгийн дэлгүүр." />
+  <meta name="keywords" content="цэцэг, баглаа, цэцгийн дэлгүүр, Delbee Flowers, Улаанбаатар, хуримын баглаа, төрсөн өдрийн баглаа" />
+  <meta property="og:title" content="Delbee Flowers — Таны сэтгэлийг цэцгээр илэрхийлье" />
+  <meta property="og:description" content="Бүх төрлийн баяр ёслолд зориулсан шинэхэн цэцгийн баглаа, бэлэг." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: Poppins (body) + Playfair Display (elegant headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== Loading screen ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__flower">🌸</div>
+    <p class="loader__text">Delbee Flowers</p>
+  </div>
+
+  <!-- ===== Sticky navigation ===== -->
+  <header class="nav" id="nav">
+    <nav class="nav__inner container" aria-label="Үндсэн цэс">
+      <a href="#hero" class="nav__logo">🌸 <span>Delbee <em>Flowers</em></span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Цэс нээх" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#hero" class="nav__link">Нүүр</a></li>
+        <li><a href="#about" class="nav__link">Бидний тухай</a></li>
+        <li><a href="#branches" class="nav__link">Салбарууд</a></li>
+        <li><a href="#gallery" class="nav__link">Баглаанууд</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Холбоо барих</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Promotional banner (auto-generated from the PROMOTIONS
+         array in script.js — edit the data there, not this HTML) ===== -->
+    <div class="promo-slot" id="promoSlot"></div>
+
+    <!-- ===== 1. Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <!-- Floating decorative petals -->
+      <div class="hero__petals" aria-hidden="true">
+        <span>🌸</span><span>🌷</span><span>🌸</span><span>💮</span><span>🌸</span><span>🌺</span>
+      </div>
+
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal">Цэцгийн бутик</p>
+        <h1 class="hero__title reveal">🌸 Delbee Flowers</h1>
+        <p class="hero__subtitle reveal">Таны сэтгэлийг цэцгээр илэрхийлье.</p>
+        <a href="#gallery" class="btn btn--primary reveal">Манай баглаанууд</a>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Доош гүйлгэх">
+        <span class="hero__scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- ===== 2. About ===== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">Бидний тухай</h2>
+        <div class="section__divider reveal" aria-hidden="true">✿</div>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              <strong>Delbee Flowers</strong> нь бүх төрлийн баяр ёслол, төрсөн өдөр, хурим,
+              хайртай хүндээ зориулах шинэхэн цэцгийн баглаа, бэлгийг урладаг цэцгийн дэлгүүр юм.
+            </p>
+            <p>
+              Бид хэрэглэгч бүрийн хүсэлд нийцсэн өвөрмөц дизайнтай баглаа урлаж,
+              чанартай үйлчилгээ үзүүлэхийг зорьдог.
+            </p>
+
+            <ul class="about__features">
+              <li class="reveal">🌷 <span>Өдөр бүр шинэхэн цэцэг</span></li>
+              <li class="reveal">🎀 <span>Өвөрмөц гар урлал</span></li>
+              <li class="reveal">🚚 <span>Хот дотор шуурхай хүргэлт</span></li>
+            </ul>
+          </div>
+
+          <figure class="about__image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1471899236350-e3016bf1e69e?auto=format&fit=crop&w=800&q=80"
+              alt="Delbee Flowers дэлгүүрийн шинэхэн цэцгийн баглаа"
+              loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Branches ===== -->
+    <section class="branches section section--tinted" id="branches">
+      <div class="container">
+        <h2 class="section__title reveal">Салбарууд</h2>
+        <div class="section__divider reveal" aria-hidden="true">✿</div>
+        <p class="section__lead reveal">Танд хамгийн ойр Delbee Flowers салбараа сонгоорой.</p>
+
+        <div class="branches__grid" id="branchesGrid">
+          <!-- Location cards are rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Categories + 5. Gallery ===== -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <h2 class="section__title reveal">Манай баглаанууд</h2>
+        <div class="section__divider reveal" aria-hidden="true">✿</div>
+        <p class="section__lead reveal">Ангилал дээр дарж баглаануудыг бүтэн дэлгэцээр үзээрэй.</p>
+
+        <!-- Category cards -->
+        <div class="categories__grid" id="categoriesGrid">
+          <!-- Category cards are rendered by script.js -->
+        </div>
+
+        <!-- Filterable thumbnail gallery -->
+        <div class="gallery__filters reveal" id="galleryFilters" role="tablist" aria-label="Галерейн шүүлтүүр">
+          <!-- Filter buttons are rendered by script.js -->
+        </div>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <!-- Thumbnails are rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. Contact ===== -->
+    <section class="contact section section--tinted" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Холбоо барих</h2>
+        <div class="section__divider reveal" aria-hidden="true">✿</div>
+
+        <div class="contact__grid">
+          <div class="contact__cards">
+            <a class="contact__card reveal" href="https://instagram.com/delbeeflowers" target="_blank" rel="noopener">
+              <span class="contact__icon" aria-hidden="true">📸</span>
+              <div>
+                <h3>Instagram</h3>
+                <p>@delbeeflowers</p>
+              </div>
+            </a>
+
+            <a class="contact__card reveal" href="tel:+97699943263">
+              <span class="contact__icon" aria-hidden="true">📞</span>
+              <div>
+                <h3>Утас</h3>
+                <p>+976 9994 3263</p>
+              </div>
+            </a>
+
+            <a class="contact__card reveal" href="mailto:delbeeflowers@gmail.com">
+              <span class="contact__icon" aria-hidden="true">✉️</span>
+              <div>
+                <h3>Имэйл</h3>
+                <p>delbeeflowers@gmail.com</p>
+              </div>
+            </a>
+
+            <a class="contact__card contact__card--messenger reveal" href="https://m.me/delbeeflowers" target="_blank" rel="noopener">
+              <span class="contact__icon" aria-hidden="true">💬</span>
+              <div>
+                <h3>Messenger</h3>
+                <p>Шууд захиалга өгөх</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Google Map placeholder -->
+          <div class="contact__map reveal">
+            <iframe
+              title="Delbee Flowers байршил — Улаанбаатар"
+              src="https://www.google.com/maps?q=Ulaanbaatar,Mongolia&z=12&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 7. Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">🌸 Delbee Flowers © 2026</p>
+      <p class="footer__made">Made with ❤️</p>
+    </div>
+  </footer>
+
+  <!-- ===== Floating buttons ===== -->
+  <a href="https://m.me/delbeeflowers" target="_blank" rel="noopener"
+     class="fab fab--messenger" aria-label="Messenger-ээр холбогдох">💬</a>
+
+  <button class="fab fab--top" id="backToTop" aria-label="Дээш буцах">↑</button>
+
+  <!-- ===== Fullscreen gallery modal ===== -->
+  <div class="modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Цэцгийн зургийн галерей" hidden>
+    <div class="modal__backdrop" data-close></div>
+
+    <div class="modal__body">
+      <button class="modal__close" data-close aria-label="Хаах (ESC)">✕</button>
+
+      <h3 class="modal__title" id="modalTitle"></h3>
+
+      <div class="modal__stage" id="modalStage">
+        <button class="modal__arrow modal__arrow--prev" id="modalPrev" aria-label="Өмнөх зураг">‹</button>
+        <figure class="modal__figure">
+          <img class="modal__image" id="modalImage" src="" alt="" />
+        </figure>
+        <button class="modal__arrow modal__arrow--next" id="modalNext" aria-label="Дараагийн зураг">›</button>
+      </div>
+
+      <p class="modal__counter" id="modalCounter" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
